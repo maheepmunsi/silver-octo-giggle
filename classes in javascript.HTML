@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Classes in JavaScript</title>
+</head>
+
+<body>
+    <p>how to use JavaScript</p>
+    <div id="student1"></div>
+    <div id="student2"></div>
+    <script>
+        class Student {
+            constructor(name, age, grade) {
+                this.name = name;
+                this.age = age;
+                this.grade = grade;
+            }
+        }
+        const student1 = new Student("Alice", 20, "A");
+        const student2 = new Student("Bob", 22, "B");
+
+        document.getElementById("student1").innerHTML = "Student 1: " + student1.name + ", Age: " + student1.age + ", Grade: " + student1.grade;
+        document.getElementById("student2").innerHTML = "Student 2: " + student2.name + ", Age: " + student2.age + ", Grade: " + student2.grade;
+    </script>
+
+</body>
+
+</html>
